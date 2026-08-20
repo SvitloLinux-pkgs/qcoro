@@ -1,7 +1,7 @@
 setuptools
 wheel
 pymdown-extensions~=10.11
-pygments~=2.19
+pygments~=2.21
 mkdocs
 mkdocs-material
 mkdocs-section-index
